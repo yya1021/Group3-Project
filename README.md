@@ -1,7 +1,7 @@
 # 优选商城（电商平台）
 
 > 前后端分离的电商交易平台：**Vue 3 前端 + Node.js/Express 后端**。
-> 本项目由原「座椅联合图书馆」系统改造而来，现支持四角色权限、商城、订单、审计日志与管理员 TOTP 认证。
+> 本项目支持四角色权限、商城、订单、审计日志与管理员 TOTP 认证。
 
 - 前端：Vue 3 + Vite + Vue Router
 - 后端：Node.js + Express（模块化路由）
@@ -16,20 +16,9 @@
 > 注意：`node_modules/` 与构建产物已加入 `.gitignore` 不入库；首次克隆后请先在仓库根目录执行 `npm install` 安装依赖。
 
 
-开两个终端窗口：
+启动start.bat
 
-**终端 1 —— 启动后端（端口 3000）：**
-
-
-cd vue\server
-node src\server.js
-
-**终端 2 —— 启动前端（端口 5173）：**
-
-cd vue
-node node_modules\vite\bin\vite.js client
-
-启动后访问 http://localhost:5173 即可，前端会自动把 `/api` 代理到后端 3000 端口。
+后访问 http://localhost:5173 即可，前端会自动把 `/api` 代理到后端 3000 端口。
 
 ## 运行测试
 
