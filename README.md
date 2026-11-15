@@ -16,7 +16,7 @@
 > 注意：`node_modules/` 与构建产物已加入 `.gitignore` 不入库；首次克隆后请先在仓库根目录执行 `npm install` 安装依赖。
 
 
-启动start.bat
+启动 `start.bat`
 
 后访问 http://localhost:5173 即可，前端会自动把 `/api` 代理到后端 3000 端口。
 
